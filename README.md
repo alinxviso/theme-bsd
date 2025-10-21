@@ -6,4 +6,7 @@
 
 # Installation
 
-Either source the files in your fish config as `source path/to/theme/fish_*.fish` or something like that or clone the repo into `.local/share/omf/themes/` and run `omf theme theme-bsd`
+Either source the files in your fish config as `source path/to/theme/fish_*.fish` or something like that, or if you have oh-my-fish installed, you can run the following: 
+```
+git clone https://github.com/alinxviso/theme-bsd.git ~/.local/share/omf/themes/bsd && omf theme bsd
+```
